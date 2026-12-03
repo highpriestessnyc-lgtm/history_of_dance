@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HISTORY OF DANCE — ストリートダンスの歴史</title>
+<meta name="description" content="SOUL DANCE、LOCKIN'、POPPIN'、BREAKIN'、HIPHOP、HOUSE、WAACKING、KRUMP、LITEFEET、VOGUE——ストリート／クラブダンス10ジャンルの歴史、キーパーソン、ステップ辞典と年表。">
+<style>
+  :root{
+    --bg:#070707; --bg2:#101010; --panel:#141414; --line:#2b2b2b;
+    --ink:#f2ede4; --mut:#9a937f; --gold:#e8a812; --red:#e03a1e; --cream:#efe6cf;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+  ::selection{background:var(--gold);color:#000}
+  a{color:var(--gold)}
+
+  /* ---------- HERO ---------- */
+  .hero{min-height:92vh;display:flex;flex-direction:column;justify-content:flex-end;padding:6vw;border-bottom:6px solid var(--gold);
+    background:
+      radial-gradient(1100px 500px at 85% -10%, rgba(232,168,18,.22), transparent 60%),
+      radial-gradient(800px 420px at -10% 110%, rgba(224,58,30,.16), transparent 60%),
+      linear-gradient(180deg,#050505,#0b0b0b)}
+  .hero .kick{letter-spacing:.5em;font-size:12px;color:var(--gold);font-weight:700}
+  .hero h1{font-size:clamp(52px,12.5vw,168px);line-height:.95;font-weight:900;letter-spacing:.01em;margin:18px 0 8px;text-transform:uppercase}
+  .hero h1 .o{color:transparent;-webkit-text-stroke:2px var(--gold)}
+  .hero h1 .r{color:var(--red)}
+  .hero .sub{max-width:760px;color:var(--cream);font-size:clamp(14px,2vw,19px)}
+  .hero .meta{margin-top:26px;color:var(--mut);font-size:13px;letter-spacing:.14em}
+
+  /* ---------- NAV ---------- */
+  nav{position:sticky;top:0;z-index:50;background:rgba(7,7,7,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .row{display:flex;flex-wrap:wrap;gap:4px;padding:10px 4vw;align-items:center}
+  nav .brand{font-weight:900;letter-spacing:.08em;margin-right:14px;color:var(--ink);text-decoration:none;font-size:15px}
+  nav .brand b{color:var(--gold)}
+  nav a.g{color:var(--cream);text-decoration:none;font-size:12.5px;font-weight:700;letter-spacing:.06em;padding:6px 11px;border:1px solid var(--line);border-radius:999px}
+  nav a.g:hover{border-color:var(--gold);color:var(--gold)}
+  nav a.soul{border-color:var(--gold);color:var(--gold)}
+
+  main{max-width:1060px;margin:0 auto;padding:0 5vw 40px}
+  section{padding:84px 0 20px;border-bottom:1px solid var(--line)}
+  .ghead .no{font-size:13px;letter-spacing:.45em;color:var(--red);font-weight:900}
+  .ghead h2{font-size:clamp(40px,8.5vw,96px);line-height:1.02;font-weight:900;text-transform:uppercase;margin:6px 0 4px}
+  .ghead h2 .accent{color:var(--gold)}
+  .ghead .jp{font-size:clamp(15px,2.4vw,22px);font-weight:700;color:var(--cream);letter-spacing:.12em}
+  .ghead .origin{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+  .tag{font-size:12px;font-weight:700;letter-spacing:.08em;border:1px solid var(--gold);color:var(--gold);padding:4px 12px;border-radius:999px}
+  .tag.dim{border-color:var(--line);color:var(--mut)}
+  .lead{font-size:clamp(15px,2vw,18px);color:var(--cream);max-width:820px;margin:14px 0 8px}
+  h3.blk{font-size:clamp(20px,3.4vw,30px);font-weight:900;margin:38px 0 12px;padding-left:14px;border-left:6px solid var(--gold);letter-spacing:.04em}
+  h3.blk.red{border-left-color:var(--red)}
+  p{max-width:840px;margin:10px 0;color:#ddd6c6}
+  p b, li b{color:var(--ink)}
+  .gold{color:var(--gold);font-weight:700}
+  ul.plain{list-style:none;max-width:840px}
+  ul.plain li{padding:7px 0 7px 20px;position:relative;color:#ddd6c6;border-bottom:1px dashed #262626}
+  ul.plain li::before{content:"▸";position:absolute;left:0;color:var(--gold)}
+
+  /* timeline */
+  .tl{list-style:none;max-width:860px;margin-top:6px}
+  .tl li{display:flex;gap:16px;padding:9px 0;border-bottom:1px solid #1e1e1e}
+  .tl .yr{flex:0 0 108px;font-weight:900;color:var(--gold);font-size:15px;letter-spacing:.03em}
+  .tl .ev{color:#ddd6c6}
+  @media(max-width:560px){.tl li{flex-direction:column;gap:0}.tl .yr{flex:none}}
+
+  /* step dictionary */
+  .dict{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:14px}
+  .step{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--gold);padding:16px 16px 12px}
+  .step.red{border-top-color:var(--red)}
+  .step h4{font-size:19px;font-weight:900;letter-spacing:.02em;line-height:1.3}
+  .step .yr{color:var(--gold);font-size:12px;font-weight:700;letter-spacing:.14em}
+  .step p{font-size:13.5px;color:#cfc8b6;margin-top:6px;line-height:1.7}
+  .moves{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;max-width:900px}
+  .mv{border:1px solid var(--line);background:var(--bg2);padding:7px 13px;font-size:13.5px;font-weight:700;color:var(--cream)}
+  .mv small{display:block;font-weight:400;color:var(--mut);font-size:11.5px;letter-spacing:.02em}
+
+  .note{background:#16130a;border:1px solid #3a2f10;padding:16px 18px;margin:22px 0;max-width:860px}
+  .note .t{color:var(--gold);font-weight:900;letter-spacing:.1em;font-size:13px}
+  .note p{margin:6px 0 0;font-size:14.5px}
+
+  .big-quote{font-size:clamp(24px,4.6vw,44px);font-weight:900;line-height:1.45;margin:34px 0 6px;max-width:900px}
+  .big-quote .g{color:var(--gold)} .big-quote .r{color:var(--red)}
+
+  footer{padding:60px 5vw 80px;max-width:1060px;margin:0 auto;color:var(--mut);font-size:13px}
+  footer .fb{font-size:clamp(26px,5vw,52px);font-weight:900;color:var(--ink);text-transform:uppercase;line-height:1.1;margin-bottom:14px}
+  footer .fb span{color:var(--gold)}
+  .totop{display:inline-block;margin-top:18px;color:var(--gold);font-weight:700;text-decoration:none;border:1px solid var(--gold);padding:8px 18px;border-radius:999px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="kick">STREET &amp; CLUB DANCE ARCHIVE</div>
+  <h1>HISTORY<br><span class="o">OF</span> <span class="r">DANCE</span></h1>
+  <p class="sub">パーティーの輪の中から生まれ、クラブのフロアで磨かれ、世界中に広がったストリートダンス。その源流は1960年代のアメリカ、ソウルミュージックのパーティーダンスにある。ここでは10ジャンルの成り立ち、キーパーソン、代表ステップと年表を辿る。</p>
+  <div class="meta">10 GENRES ／ SOUL DANCE 特別編（ステップ辞典つき）</div>
+</header>
+
+<nav>
+  <div class="row">
+    <a class="brand" href="#top">HISTORY <b>OF</b> DANCE</a>
+    <a class="g soul" href="#soul">SOUL DANCE ★</a>
+    <a class="g" href="#lockin">LOCKIN'</a>
+    <a class="g" href="#poppin">POPPIN'</a>
+    <a class="g" href="#breakin">BREAKIN'</a>
+    <a class="g" href="#hiphop">HIPHOP</a>
+    <a class="g" href="#house">HOUSE</a>
+    <a class="g" href="#waacking">WAACKING</a>
+    <a class="g" href="#krump">KRUMP</a>
+    <a class="g" href="#litefeet">LITEFEET</a>
+    <a class="g" href="#vogue">VOGUE</a>
+  </div>
+</nav>
+
+<main id="top">
+
+<!-- ================= SOUL DANCE ================= -->
+<section id="soul">
+  <div class="ghead">
+    <div class="no">GENRE 01 — THE ROOT</div>
+    <h2>SOUL <span class="accent">DANCE</span></h2>
+    <div class="jp">ソウルダンス ― すべての源流</div>
+    <div class="origin">
+      <span class="tag">1960年代〜</span><span class="tag">アメリカ（南部〜全米）</span><span class="tag">音楽：ソウル／R&amp;B／ファンク</span><span class="tag dim">パーティーダンス／ソーシャルダンス</span>
+    </div>
+  </div>
+
+  <p class="lead">ストリートダンスの歴史は、ここから始まる。1960年代、アメリカの黒人コミュニティのパーティーやクラブで、人々はソウルミュージックに合わせて即興で踊っていた。振付ではなく、その場のグルーヴとノリで生まれる<b>ソーシャルダンス（パーティーダンス）</b>——それがソウルダンスだ。後に生まれるロックダンス、ブレイキン、ヒップホップダンスのステップや感覚の多くが、この時代のパーティーダンスを源流に持つ。</p>
+
+  <h3 class="blk">1. 音楽とダンスが一緒に生まれた時代</h3>
+  <p>1950年代後半から60年代にかけて、R&amp;Bがソウルミュージックへと発展した。モータウン（デトロイト、1959年設立）、スタックス（メンフィス）といったレーベルがヒットを連発し、ラジオとレコードを通じて全米のパーティーに届いた。当時の流行歌の多くは「踊り方」を歌ったダンスソングで、曲がヒットするとステップが流行し、ステップが流行するとまた新しい曲が生まれる——音楽とダンスが互いを押し上げ合う文化だった。</p>
+  <p>1960年の<b>ザ・ツイスト</b>の大ブームは、パートナーと組まずに一人で自由に踊るソーシャルダンスを大人の社交場にまで広げた決定的な出来事だった。以後、マッシュポテト、ザ・ジャーク、ポニー、ワトゥシなど、次々と新しいステップが生まれては全国に広がっていった。</p>
+
+  <h3 class="blk">2. ジェームス・ブラウンという衝撃</h3>
+  <p>ソウルダンスを語る上で外せないのが<b class="gold">ジェームス・ブラウン</b>だ。彼は歌手であると同時に時代を代表するダンサーでもあった。キャメルウォーク、マッシュポテト、スライド、スピン、開脚スプリットからの起き上がり——そのキレと速さは当時のダンサーたちの教科書になった。</p>
+  <p>1960年代後半、彼の音楽がファンクへと進化すると、ダンスも「ステップをなぞる」ものから、ビートの裏側まで体で刻む<b>グルーヴ中心のフリーな踊り（ゲットダウン）</b>へ変わっていく。1972年の「Get on the Good Foot」は、彼の代名詞的なフットワーク＝<b>グッドフット</b>をそのまま曲名にした代表作で、後のブレイキン（B-boying）の動きにも直接つながったとされる。ヒップホップのDJたちが彼のレコードのブレイク（間奏）を繰り返し回したことも、ダンス史の大きな接続点だ。</p>
+
+  <h3 class="blk">3. Soul Train ― ダンスを全国に届けたテレビ</h3>
+  <p>1970年、シカゴのローカル番組として始まり、1971年から全米放送となった音楽番組<b class="gold">『Soul Train』</b>（司会・制作：ドン・コーネリアス）は、ダンス史の転換点だった。それまで地域ごとに閉じていた黒人のパーティーダンスが、毎週テレビを通じて全米の若者の目に触れるようになったのだ。</p>
+  <p>番組名物が、向かい合った2列の間を参加者が即興で踊り抜ける<b>ソウル・トレイン・ライン</b>。この「列の間を一人ずつ踊って通る」形式は、サイファー（輪になって順番に踊る文化）と並んで、ストリートダンスの「見せ合う・受け継ぐ」仕組みの原型になった。番組のダンサーたちは各地の最新ステップを持ち込み、ロサンゼルスのロッキングなど新興ジャンルの拡散にも大きく貢献した（詳細は LOCKIN' の章へ）。</p>
+
+  <h3 class="blk red">ステップ辞典 ― 1960s パーティーダンス</h3>
+  <p>当時のパーティーで踊られた代表的なステップ。多くは曲名そのものがステップ名になっている。今のソウルダンスのレッスンでも基礎として受け継がれているものが多い。</p>
+  <div class="dict">
+    <div class="step"><h4>The Twist</h4><div class="yr">1960</div><p>腰をひねり、タオルを絞るように体をツイストさせる。チャビー・チェッカーの曲で世界的ブームとなり、「一人で自由に踊る」文化の扉を開いた。</p></div>
+    <div class="step"><h4>Mashed Potato</h4><div class="yr">1960</div><p>かかとの内・外ひねりを繰り返して進むステップ。その名の通りジャガイモを潰すような足さばき。ジェームス・ブラウンも得意とした。</p></div>
+    <div class="step"><h4>The Pony</h4><div class="yr">1961</div><p>馬に乗って駆けるように跳ねるステップ。チャビー・チェッカー「Pony Time」で流行。手綱を引く仕草が特徴。</p></div>
+    <div class="step"><h4>Hitch Hike</h4><div class="yr">1962</div><p>親指を立ててヒッチハイクするように腕を振る仕草が中心。マーヴィン・ゲイの同名曲で広まった。</p></div>
+    <div class="step"><h4>The Watusi</h4><div class="yr">1962</div><p>腕を大きく振り回しながらリズムに乗るダンス。オーロンズのヒット曲で全米に広がった。</p></div>
+    <div class="step"><h4>The Monkey</h4><div class="yr">1963</div><p>猿の仕草をコミカルに真似るステップ。メジャー・ランスの曲で知られる、遊び心の強いパーティーダンス。</p></div>
+    <div class="step"><h4>The Jerk</h4><div class="yr">1964</div><p>腕を前後に振り、手首のスナップと体の「ジャーク（引くような動き）」で刻む。ラークスの同名曲が火付け役。</p></div>
+    <div class="step"><h4>The Swim</h4><div class="yr">1964</div><p>クロールや平泳ぎのように腕を回し、泳ぐ真似をするステップ。ボビー・フリーマンの曲で流行した。</p></div>
+    <div class="step"><h4>Boogaloo</h4><div class="yr">1966</div><p>ラテンとソウルが融合した「ラテン・ソウル」のブームと共に広がった、肩や体のロールを効かせた緩やかなステップ。後に西海岸ファンクダンスの名称にも受け継がれた言葉。</p></div>
+    <div class="step"><h4>The Horse</h4><div class="yr">1968</div><p>クリフ・ノーブルズ＆カンパニーのインストゥルメンタル・ヒット「The Horse」に合わせて踊られた、行進とギャロップを混ぜたようなステップ。</p></div>
+    <div class="step"><h4>Funky Chicken</h4><div class="yr">1969</div><p>両腕を鶏の羽ばたきのようにバタつかせるコミカルなダンス。ルーファス・トーマス「Do the Funky Chicken」で大流行した。</p></div>
+    <div class="step red"><h4>Camel Walk</h4><div class="yr">SOUL CLASSIC</div><p>膝を曲げて重心を低く保ち、滑るように前へ進むウォーク。ジェームス・ブラウンの看板ムーブのひとつで、ソウルダンスの基礎ステップとして今も踊られる。</p></div>
+    <div class="step red"><h4>Good Foot</h4><div class="yr">1972</div><p>ジェームス・ブラウンの代名詞的フットワーク。素早い足さばき、スライド、ターン、ドロップを畳みかける。彼の同名曲がそのまま名前の由来。ブレイキンの源流のひとつ。</p></div>
+    <div class="step red"><h4>The Robot</h4><div class="yr">1960s後半〜</div><p>関節をカクカクと止めながら動くロボットの真似。1960年代末に登場し、1970年代にテレビを通じて大流行。後のポッピンにもつながる表現。</p></div>
+    <div class="step red"><h4>Soul Train Line</h4><div class="yr">1970〜</div><p>ステップではなく「形式」。向かい合う2列の間を、一人（一組）ずつ即興で踊り抜ける。見せ合い・受け継ぐ文化の原型となった『Soul Train』の名物コーナー。</p></div>
+  </div>
+
+  <h3 class="blk">4. ファンクの時代、そしてロッキングへの橋</h3>
+  <p>1970年代に入ると主役はファンクへ移る。ステップを「決まった型」として踊る時代から、音のグルーヴに身を委ねて自由に踊る<b>ゲットダウン</b>の感覚が中心になった。この自由さの中から、各地で新しいジャンルが枝分かれしていく。</p>
+  <p>ロサンゼルスでは、ファンクに合わせて踊っていた<b class="gold">ドン・キャンベル</b>が、踊りの最中に関節を一瞬「ロック（固定）」する動きを偶然生み出し、それが <a href="#lockin">LOCKIN'</a> になった。つまりソウルダンスは、単なる「昔のダンス」ではなく、ストリートダンス全体の幹（みき）そのものなのだ。</p>
+
+  <div class="note">
+    <div class="t">POINT</div>
+    <p>ソウルダンスの本質は「振付の再現」ではなく「その場の音楽とノリへの反応」。ステップ辞典の名前は共通言語だが、実際のフロアでは組み合わせと即興がすべてだった。この精神は、後のすべてのジャンルのサイファー文化に受け継がれている。</p>
+  </div>
+
+  <h3 class="blk">年表 ― SOUL DANCE</h3>
+  <ul class="tl">
+    <li><span class="yr">1959</span><span class="ev">モータウンがデトロイトで設立。ソウルミュージックの量産体制が始まる</span></li>
+    <li><span class="yr">1960</span><span class="ev">「The Twist」大ブーム。一人で自由に踊るソーシャルダンスが全米に広がる</span></li>
+    <li><span class="yr">1960–64</span><span class="ev">Mashed Potato、Pony、Jerk、Swim などステップ・ソングが次々にヒット</span></li>
+    <li><span class="yr">1965</span><span class="ev">ジェームス・ブラウン「Papa's Got a Brand New Bag」——ファンクの幕開け</span></li>
+    <li><span class="yr">1966</span><span class="ev">ラテン・ソウル（ブガルー）ブーム。ニューヨークのラテン音楽とソウルが交わる</span></li>
+    <li><span class="yr">1969</span><span class="ev">ルーファス・トーマス「Do the Funky Chicken」。パーティーダンスの流行が続く</span></li>
+    <li><span class="yr">1970</span><span class="ev">『Soul Train』がシカゴで放送開始（1971年から全米放送）。ソウル・トレイン・ラインが名物に</span></li>
+    <li><span class="yr">1972</span><span class="ev">ジェームス・ブラウン「Get on the Good Foot」。グッドフットが象徴的フットワークに</span></li>
+    <li><span class="yr">1970s</span><span class="ev">ファンク全盛。LAでロッキング、オークランドでブガルー／ストラッティングなど、西海岸のファンクダンスが発展</span></li>
+  </ul>
+</section>
+
+<!-- ================= LOCKIN' ================= -->
+<section id="lockin">
+  <div class="ghead">
+    <div class="no">GENRE 02</div>
+    <h2>LOCKIN<span class="accent">'</span></h2>
+    <div class="jp">ロッキン（ロッキング）</div>
+    <div class="origin">
+      <span class="tag">1960年代末〜</span><span class="tag">ロサンゼルス</span><span class="tag">音楽：ファンク</span><span class="tag dim">創始者：ドン・キャンベル</span>
+    </div>
+  </div>
+
+  <p class="lead">ストリートダンスの中で、最初に「ジャンル」として確立したスタイルのひとつ。ファンクに合わせて踊る中で、動きをピタッと止める「ロック」の感覚が生まれ、笑顔とジェスチャーで観客とコミュニケーションする、ショー的なダンスへと育った。</p>
+
+  <h3 class="blk">成り立ち</h3>
+  <p>1960年代末、ロサンゼルスのクラブでファンクに合わせて踊っていた<b class="gold">ドン・キャンベル（Don Campbell）</b>が、ステップの途中で腕や体の関節を一瞬固定して止まる動きを偶然生み出した。周囲がその面白さに沸いたことから、彼は止まる動きを意図的に組み込み、「キャンベルロック（The Campbell Lock）」と呼ばれるスタイルを築いていく。</p>
+  <p>1971年から全米放送が始まった『Soul Train』に出演すると、そのスタイルは一気に広まった。1973年にはキャンベルを中心にプロチーム<b class="gold">ザ・ロッカーズ（The Lockers）</b>が結成される。メンバーにはトニー・バジル、フレッド・ベリー（愛称 Rerun）らが名を連ね、テレビ番組やステージでロッキングを全米に知らしめた。「ダンサーがチームを作り、衣装を揃え、ショーとして踊る」という形も、彼らが切り開いたものだ。</p>
+  <p>ロッキングの特徴は、技術だけでなく<b>キャラクターとユーモア</b>にある。指を差す（ポイント）、観客に手を振る、笑いかける——フロアを「舞台」に変えるエンターテインメント性が、後の多くのジャンルに影響を与えた。</p>
+
+  <h3 class="blk">代表ムーブ</h3>
+  <div class="moves">
+    <span class="mv">Lock<small>関節を一瞬固定して止まる基本動作</small></span>
+    <span class="mv">Point<small>人差し指で観客や相手を差す</small></span>
+    <span class="mv">Wrist Twirl<small>手首を回すロッカーズの signature</small></span>
+    <span class="mv">Scoo B Doo<small>膝を曲げて弾むように進むステップ</small></span>
+    <span class="mv">Stop'n Go<small>進んで止まる、緩急のステップ</small></span>
+    <span class="mv">Leo Walk<small>大股で歩くウォーク系ステップ</small></span>
+    <span class="mv">Skeeter Rabbit<small>跳ねるような足運びのステップ</small></span>
+    <span class="mv">Pacing<small>その場で足踏みしながらリズムを取る</small></span>
+    <span class="mv">Give Five<small>ハイタッチの仕草を取り入れた動き</small></span>
+    <span class="mv">Alpha<small>片手で体を支えるように倒れ込むポーズ系ムーブ</small></span>
+  </div>
+
+  <h3 class="blk">年表 ― LOCKIN'</h3>
+  <ul class="tl">
+    <li><span class="yr">1960s末</span><span class="ev">ドン・キャンベルがLAのクラブで「ロック」の動きを生み出す</span></li>
+    <li><span class="yr">1971〜</span><span class="ev">『Soul Train』出演をきっかけにキャンベルロックが全米へ広がる</span></li>
+    <li><span class="yr">1973</span><span class="ev">The Lockers 結成。テレビやショーを通じてロッキングを確立</span></li>
+    <li><span class="yr">1970s後半</span><span class="ev">テレビ・映画を通じて国際的に知られるようになる</span></li>
+    <li><span class="yr">2000s〜</span><span class="ev">世界各地のバトルシーンで「LOCKIN'」として再評価され、世代を超えて受け継がれる</span></li>
+  </ul>
+</section>
+
+<!-- ================= POPPIN' ================= -->
+<section id="poppin">
+  <div class="ghead">
+    <div class="no">GENRE 03</div>
+    <h2>POPPIN<span class="accent">'</span></h2>
+    <div class="jp">ポッピン</div>
+    <div class="origin">
+      <span class="tag">1970年代半ば〜</span><span class="tag">カリフォルニア（フレズノ／オークランド）</span><span class="tag">音楽：ファンク</span><span class="tag dim">創始者：ブガルー・サム</span>
+    </div>
+  </div>
+
+  <p class="lead">筋肉をビートに合わせて瞬間的に弾ませる「ポップ（ヒット）」を核に、ウェーブ、ロボット、タッティングなど多彩な表現を束ねる西海岸ファンクダンスの総称。同じカリフォルニアでも、ロッキングとは別の土地・別の文脈から生まれた。</p>
+
+  <h3 class="blk">成り立ち</h3>
+  <p>北カリフォルニアのオークランドには、1960年代のラテン・ソウルとは別に、ファンクに合わせて独特のポーズとステップで踊る「ブガルー」の文化があった。一方、中部フレズノでは<b class="gold">ブガルー・サム（Boogaloo Sam、本名 Sam Solomon）</b>が、ブガルーに筋肉の弾ませ（ポップ）を組み合わせた新しいスタイルを1970年代半ばに築く。</p>
+  <p>1977年、サムはロングビーチで<b class="gold">エレクトリック・ブガルーズ（Electric Boogaloos）</b>を結成。ポッピン・ピート、ミスター・ウィグルズ（後にニューヨークで活躍）ら実力者を擁し、テレビ出演を通じてポッピン／ブガルーを世界に広めた。1980年代にはマイケル・ジャクソンがバックスライド（通称ムーンウォーク）をテレビで披露し、「滑るように後退する」表現が世界中の度肝を抜いたことも、この系譜の拡散を後押しした。</p>
+  <p>ポッピンは単一のステップではなく、<b>身体表現の「言語体系」</b>だ。波（ウェービング）、ロボット、幾何学的な腕の形（タッティング）、首や体のアイソレーションなど、スタイルごとに異なる文法を持ち、今も発展し続けている。</p>
+
+  <h3 class="blk">代表ムーブ／スタイル</h3>
+  <div class="moves">
+    <span class="mv">Pop / Hit<small>筋肉を瞬間的に弾ませてビートを打つ基本</small></span>
+    <span class="mv">Boogaloo<small>体を緩く揺らし流れるように踊る土台のスタイル</small></span>
+    <span class="mv">Waving<small>波が体を伝うように関節を連動させる</small></span>
+    <span class="mv">Tutting<small>腕と指で直角・幾何学模様を作る</small></span>
+    <span class="mv">Robot<small>機械の動きを真似る古典的表現</small></span>
+    <span class="mv">Strutting<small>オークランド発、ポーズを連続させるスタイル</small></span>
+    <span class="mv">Glide / Backslide<small>滑るように移動するフットワーク（ムーンウォーク）</small></span>
+    <span class="mv">Animation<small>コマ撮り映像のようにカクカクと動く表現</small></span>
+    <span class="mv">Ticking<small>細かい刻みで動きを区切る表現</small></span>
+    <span class="mv">Isolation<small>体の一部だけを独立して動かす技術全般</small></span>
+  </div>
+
+  <h3 class="blk">年表 ― POPPIN'</h3>
+  <ul class="tl">
+    <li><span class="yr">1960s–70s</span><span class="ev">オークランドでファンク・ブガルーの文化が育つ</span></li>
+    <li><span class="yr">1970s半ば</span><span class="ev">ブガルー・サムがフレズノでポップとブガルーを融合したスタイルを確立</span></li>
+    <li><span class="yr">1977</span><span class="ev">Electric Boogaloos 結成。テレビ出演で世界へ</span></li>
+    <li><span class="yr">1983</span><span class="ev">マイケル・ジャクソンが「Motown 25」でバックスライドを披露し大ブームに</span></li>
+    <li><span class="yr">1990s〜</span><span class="ev">バトル文化と共に世界へ定着。日本を含む各国でシーンが拡大</span></li>
+  </ul>
+</section>
+
+<!-- ================= BREAKIN' ================= -->
+<section id="breakin">
+  <div class="ghead">
+    <div class="no">GENRE 04</div>
+    <h2>BREAKIN<span class="accent">'</span></h2>
+    <div class="jp">ブレイキン（ブレイクダンス）</div>
+    <div class="origin">
+      <span class="tag">1970年代〜</span><span class="tag">ニューヨーク・ブロンクス</span><span class="tag">音楽：ブレイクビーツ（ファンク／ソウル）</span><span class="tag dim">ヒップホップ4大要素のひとつ</span>
+    </div>
+  </div>
+
+  <p class="lead">ヒップホップ発祥の地ブロンクスで、DJがつなぐ「ブレイク（間奏）」の上で踊るために生まれたダンス。立ち踊りから床へ、そして回転へ——身体能力の限界を押し広げ続けた、最もアクロバティックなジャンル。</p>
+
+  <h3 class="blk">成り立ち</h3>
+  <p>1973年、ブロンクスのセジウィック・アベニュー1520番地で開かれたパーティーが、ヒップホップの出発点とされる。DJ<b class="gold">クール・ハーク（DJ Kool Herc）</b>は、ファンクやソウルのレコード2枚を使い、ドラムだけが鳴る「ブレイク」の部分を延々とつなぐ手法（ブレイクビーツ）を編み出した。そのブレイクで踊る若者たちが<b>B-boy／B-girl</b>（ブレイク・ボーイ／ガール）と呼ばれ、彼らの踊りがブレイキンになった。</p>
+  <p>アフリカ・バンバータ率いるズールー・キングス、そして1977年結成の<b class="gold">ロック・ステディ・クルー（Rock Steady Crew）</b>——クレイジー・レッグスらを擁するこのクルーが、1980年代初頭にメディアを通じてブレイキンを世界へ運んだ。映画『ワイルド・スタイル』（1982）、『フラッシュダンス』（1983）、『ビート・ストリート』（1984）がブームに火をつけた。</p>
+  <p>踊りは4つの要素で構成される。<b>トップロック</b>（立って踊る導入）、<b>ゴーダウン</b>（床へ降りる移行）、<b>フットワーク</b>（床での足さばき）、<b>パワームーブ</b>（回転技）、そして決めの<b>フリーズ</b>。ジェームス・ブラウンのグッドフットや、カンフー映画、体操の技まで、あらゆるものが取り込まれて進化した。そして2024年、パリオリンピックで「ブレイキン」が正式競技となり、パーティーの踊りが世界のスポーツの舞台に立った。</p>
+
+  <h3 class="blk">代表ムーブ</h3>
+  <div class="moves">
+    <span class="mv">Toprock<small>立って踊る導入部。個性が出る</small></span>
+    <span class="mv">6-Step<small>フットワークの基礎となる6歩の型</small></span>
+    <span class="mv">CC / Coffee Grinder<small>片脚を軸に回転するフットワーク</small></span>
+    <span class="mv">Backspin<small>背中で回る初期のパワームーブ</small></span>
+    <span class="mv">Windmill<small>肩と背中を使い脚を開いて回り続ける代表技</small></span>
+    <span class="mv">Headspin<small>頭を軸にした高速回転</small></span>
+    <span class="mv">Flare<small>体操の旋回を応用した開脚回転</small></span>
+    <span class="mv">Air Flare<small>空中で体を回す上級パワームーブ</small></span>
+    <span class="mv">Baby Freeze<small>肘を体に当てて体を支える基本フリーズ</small></span>
+    <span class="mv">Chair Freeze<small>肘を腰に当て横向きに固まるフリーズ</small></span>
+  </div>
+
+  <h3 class="blk">年表 ― BREAKIN'</h3>
+  <ul class="tl">
+    <li><span class="yr">1973</span><span class="ev">クール・ハークがブロンクスでブレイクビーツのパーティーを開始。ヒップホップの起点</span></li>
+    <li><span class="yr">1977</span><span class="ev">Rock Steady Crew 結成</span></li>
+    <li><span class="yr">1982–84</span><span class="ev">映画『ワイルド・スタイル』『フラッシュダンス』『ビート・ストリート』で世界的ブーム</span></li>
+    <li><span class="yr">1990</span><span class="ev">ドイツで Battle of the Year 開始。バトル文化が世界標準に</span></li>
+    <li><span class="yr">2004</span><span class="ev">Red Bull BC One 開始（世界最高峰の1on1バトル）</span></li>
+    <li><span class="yr">2024</span><span class="ev">パリオリンピックで正式競技として実施</span></li>
+  </ul>
+</section>
+
+<!-- ================= HIPHOP ================= -->
+<section id="hiphop">
+  <div class="ghead">
+    <div class="no">GENRE 05</div>
+    <h2>HIP<span class="accent">HOP</span></h2>
+    <div class="jp">ヒップホップダンス（パーティーダンス／ニュースクール）</div>
+    <div class="origin">
+      <span class="tag">1980年代〜</span><span class="tag">ニューヨーク</span><span class="tag">音楽：ヒップホップ／ニュージャックスウィング</span><span class="tag dim">土台はバウンスとグルーヴ</span>
+    </div>
+  </div>
+
+  <p class="lead">ブレイキンと区別して語られる「ヒップホップダンス」は、クラブやパーティーで生まれた立ち踊りの総称だ。各時代のヒット曲と一緒に新しいパーティーステップが生まれ、それを束ねる「バウンス（縦の弾み）とグルーヴ」がジャンルの心臓になっている。</p>
+
+  <h3 class="blk">成り立ち</h3>
+  <p>1980年代、ヒップホップ音楽がレコード産業の表舞台に出ると、パーティーでは次々と新しいステップが生まれた。<b>ザ・ワップ</b>、<b>キャベッジ・パッチ</b>、そして1980年代末の<b class="gold">ランニングマン</b>は、ニュージャックスウィングのヒット曲と共に世界中のクラブで踊られた。ボビー・ブラウンやMCハマーのステージングも、パーティーダンスを「見せる踊り」へ押し上げた。</p>
+  <p>1990年代、ニューヨークのクラブシーンでは<b class="gold">エリート・フォース・クルー（Elite Force Crew）</b>——ブッダ・ストレッチ、リンク、ルース・ジョイントら——が、パーティーステップを体系化し、「ヒップホップダンス」の基礎（バウンス、ロック、グルーヴの感覚）を世界中のダンサーに伝えた。日本を含む各国のヒップホップダンスの土台は、彼らのワークショップと映像を通じて築かれたと言っていい。</p>
+  <p>2000年代以降も、ハーレム・シェイク（本来の形は1980年代のハーレム発祥）、チキン・ヌードル・スープ、ダギーなど、地域とインターネットから新しいパーティーダンスが生まれ続けている。ヒップホップダンスとは「固定された型」ではなく、<b>時代ごとのパーティーの現在形</b>なのだ。</p>
+
+  <h3 class="blk">代表ステップ</h3>
+  <div class="moves">
+    <span class="mv">The Wop<small>1980年代のパーティーステップ</small></span>
+    <span class="mv">Cabbage Patch<small>両腕を回しながら弾む、1987年頃の流行ステップ</small></span>
+    <span class="mv">Running Man<small>その場で走るように脚を運ぶ象徴的ステップ</small></span>
+    <span class="mv">Roger Rabbit<small>脚を後ろへ蹴り出すように運ぶステップ</small></span>
+    <span class="mv">Robocop<small>ロボコップの動きを模したコミカルなステップ</small></span>
+    <span class="mv">Bartman<small>アニメのキャラクター発の1990年の流行ステップ</small></span>
+    <span class="mv">Harlem Shake<small>肩と体を震わせるハーレム発祥の踊り（原形は1981年）</small></span>
+    <span class="mv">Chicken Noodle Soup<small>2006年、ハーレムの曲と共に広がったステップ</small></span>
+    <span class="mv">Dougie<small>2010年、肩と体の揺れが特徴のステップ</small></span>
+    <span class="mv">Bounce / Rock<small>全ステップの土台となる縦の弾みと体の揺れ</small></span>
+  </div>
+
+  <h3 class="blk">年表 ― HIPHOP</h3>
+  <ul class="tl">
+    <li><span class="yr">1980s</span><span class="ev">ヒップホップのパーティーダンスが次々に生まれる（Wop、Cabbage Patch など）</span></li>
+    <li><span class="yr">1988–89</span><span class="ev">ニュージャックスウィング全盛。Running Man が世界中で踊られる</span></li>
+    <li><span class="yr">1992</span><span class="ev">Elite Force Crew がニューヨークで活動を本格化。パーティーステップの体系化が進む</span></li>
+    <li><span class="yr">2001</span><span class="ev">ハーレム・シェイクがヒップホップのビデオを通じて再び注目される</span></li>
+    <li><span class="yr">2006</span><span class="ev">「Chicken Noodle Soup」がヒット。地域発のダンスがネットで拡散する時代へ</span></li>
+    <li><span class="yr">2010s〜</span><span class="ev">SNSのダンスチャレンジ文化が、パーティーダンスの生まれ方そのものを変えていく</span></li>
+  </ul>
+</section>
+
+<!-- ================= HOUSE ================= -->
+<section id="house">
+  <div class="ghead">
+    <div class="no">GENRE 06</div>
+    <h2>HOU<span class="accent">SE</span></h2>
+    <div class="jp">ハウスダンス</div>
+    <div class="origin">
+      <span class="tag">1980年代〜</span><span class="tag">シカゴ／ニューヨーク</span><span class="tag">音楽：ハウスミュージック</span><span class="tag dim">土台はジャック（Jack）</span>
+    </div>
+  </div>
+
+  <p class="lead">4つ打ちのハウスミュージックと共に、クラブのフロアで育ったフリースタイルダンス。ジャズ、タップ、アフリカン、ラテン、武道まで、あらゆる動きを取り込んで「音に身を委ねる」踊りとして発展した。</p>
+
+  <h3 class="blk">成り立ち</h3>
+  <p>1977年、シカゴにクラブ「ウェアハウス（Warehouse）」が開店し、DJ<b class="gold">フランキー・ナックルズ</b>が紡ぐ新しいダンスミュージックが「ハウスミュージック」と呼ばれるようになった。ニューヨークではデヴィッド・マンキューソの「ロフト」（1970年〜）や、ラリー・レヴァンがDJを務めた「パラダイス・ガラージ」が、踊ることそのものを中心に置くクラブ文化を育てていた。</p>
+  <p>ハウスダンスの核は、胸と体幹を波のようにうねらせる<b class="gold">ジャック（Jacking）</b>だ。シカゴでは素早い<b>フットワーク</b>が、ニューヨークではスピンやフロアワークを含む<b>ロフティング</b>の系譜が発展し、両者が混ざり合って現在のハウスダンスになった。ブライアン・"フットワーク"・グリーン、イージョー・ウィルソン、マージョリー・スマース、カレーフ・セラーズ、トニー・マクレガーらが、クラブからワークショップへ、その技術と精神を世界に運んだ。</p>
+  <p>他のジャンルと違い、ハウスダンスは「バトルで勝つ」ことより「音楽と一体になる」ことを尊ぶ文化が強い。ただし2000年代以降はバトルシーンも広がり、即興性と音楽性が競われるようになっている。</p>
+
+  <h3 class="blk">代表ムーブ</h3>
+  <div class="moves">
+    <span class="mv">Jack (Jacking)<small>体幹をうねらせるハウスの心臓部</small></span>
+    <span class="mv">Farmer<small>種をまくように腕と脚を使うステップ</small></span>
+    <span class="mv">Skate<small>スケートのように滑る足運び</small></span>
+    <span class="mv">Stomp<small>床を踏み鳴らす力強いステップ</small></span>
+    <span class="mv">Gallop<small>馬の駆け足のようなリズムの脚運び</small></span>
+    <span class="mv">Hee Haw<small>脚を蹴り出すステップ</small></span>
+    <span class="mv">Train<small>腕を車輪のように回しながら進む</small></span>
+    <span class="mv">Pas de Bourrée<small>バレエ用語を借りた3歩の足運び</small></span>
+    <span class="mv">Kriss Kross<small>脚を交差させて跳ぶステップ</small></span>
+    <span class="mv">Lofting<small>スピンや床の動きを含むNY系の表現</small></span>
+  </div>
+
+  <h3 class="blk">年表 ― HOUSE</h3>
+  <ul class="tl">
+    <li><span class="yr">1970</span><span class="ev">ニューヨークでデヴィッド・マンキューソの「The Loft」が始まる</span></li>
+    <li><span class="yr">1977</span><span class="ev">シカゴ「Warehouse」開店。フランキー・ナックルズがレジデントDJに</span></li>
+    <li><span class="yr">1984–86</span><span class="ev">シカゴでハウスミュージックのレコードが次々に生まれ、ジャンルとして確立</span></li>
+    <li><span class="yr">1980s後半</span><span class="ev">シカゴのフットワークとNYのロフティングが交流し、ハウスダンスの形が育つ</span></li>
+    <li><span class="yr">2007</span><span class="ev">ニューヨークで House Dance International が始まる</span></li>
+    <li><span class="yr">2010s〜</span><span class="ev">世界各地にシーンが拡大。クラブ文化とバトル文化の両輪で発展</span></li>
+  </ul>
+</section>
+
+<!-- ================= WAACKING ================= -->
+<section id="waacking">
+  <div class="ghead">
+    <div class="no">GENRE 07</div>
+    <h2>WAACK<span class="accent">ING</span></h2>
+    <div class="jp">ワッキング（ワック）</div>
+    <div class="origin">
+      <span class="tag">1970年代初頭〜</span><span class="tag">ロサンゼルス</span><span class="tag">音楽：ディスコ</span><span class="tag dim">起源はゲイクラブの「パンキング」</span>
+    </div>
+  </div>
+
+  <p class="lead">腕を頭上で鞭のように振り回し、ポーズを決める。ディスコ全盛のロサンゼルスのクラブで生まれた、ドラマチックで華やかなダンス。その美しさの裏には、マイノリティのコミュニティが自分を表現するために切り開いた歴史がある。</p>
+
+  <h3 class="blk">成り立ち</h3>
+  <p>1970年代初頭、ロサンゼルスのゲイクラブで踊られていたスタイルは、当時「パンキング（Punking）」と呼ばれていた。映画スターのようなポーズと演技的な表現で、ディスコに合わせて自分を「魅せる」踊りだった。</p>
+  <p>中心人物が<b class="gold">タイロン・プロクター（Tyrone Proctor）</b>だ。彼はこのスタイルを「ワッキング（Waacking）」と呼び直し（"whack"＝鋭く打つ、の感覚から）、『Soul Train』のダンサーとしても活躍しながら、多くの弟子を育てた。同じくソウル・トレイン出身のジェフリー・ダニエル（後のシャラマーのメンバー）もこの系譜の重要人物だ。</p>
+  <p>1980年代にディスコが下火になるとワッキングも表舞台から姿を消しかけたが、2000年代に入って世界中でリバイバルが起こる。アーチー・バーネットらニューヨークのダンサーや新世代のダンサーたちが各地で教え始め、今ではバトルシーンの主要ジャンルのひとつとして定着している。</p>
+
+  <h3 class="blk">代表ムーブ</h3>
+  <div class="moves">
+    <span class="mv">Waack<small>腕を頭上で回し、鞭のように振る基本動作</small></span>
+    <span class="mv">Posing<small>映画スターのようにポーズを決める</small></span>
+    <span class="mv">Arm Throws<small>腕を投げ出すように伸ばす動き</small></span>
+    <span class="mv">Hair Whip<small>髪を振り回すドラマチックな表現</small></span>
+    <span class="mv">Rolls<small>肩や腕のロールで流れを作る</small></span>
+    <span class="mv">Punking<small>演技的・芝居的な表現全般（源流の呼び名）</small></span>
+  </div>
+
+  <h3 class="blk">年表 ― WAACKING</h3>
+  <ul class="tl">
+    <li><span class="yr">1970s初頭</span><span class="ev">LAのゲイクラブで「パンキング」と呼ばれる踊りが育つ</span></li>
+    <li><span class="yr">1970s</span><span class="ev">タイロン・プロクターが「ワッキング」として体系化し、『Soul Train』を通じて広がる</span></li>
+    <li><span class="yr">1980s</span><span class="ev">ディスコの衰退と共に表舞台から遠ざかる</span></li>
+    <li><span class="yr">2000s〜</span><span class="ev">世界中でリバイバル。バトルやワークショップを通じて主要ジャンルに返り咲く</span></li>
+  </ul>
+</section>
+
+<!-- ================= KRUMP ================= -->
+<section id="krump">
+  <div class="ghead">
+    <div class="no">GENRE 08</div>
+    <h2>KRU<span class="accent">MP</span></h2>
+    <div class="jp">クランプ</div>
+    <div class="origin">
+      <span class="tag">2000年代初頭〜</span><span class="tag">ロサンゼルス（サウスセントラル）</span><span class="tag">音楽：ヒップホップ</span><span class="tag dim">ルーツは「クラウン・ダンシング」</span>
+    </div>
+  </div>
+
+  <p class="lead">怒りや歓喜といった感情を、暴力ではなくダンスで爆発させる。ロサンゼルスのストリートで生まれた、最も激しく、最もスピリチュアルなジャンル。胸を弾ませ、腕を振り抜く動きの一つひとつが「叫び」だ。</p>
+
+  <h3 class="blk">成り立ち</h3>
+  <p>出発点は1992年、<b class="gold">トーマス・ジョンソン（Tommy the Clown）</b>が始めた「クラウン・ダンシング」だ。彼はピエロのメイクで子どもの誕生日パーティーを回り、ヒップホップに合わせたエネルギッシュな踊り（クラウニング）を広めた。その周りに集まった若者たちの中から、より激しく、より表現的な踊りを追求する動きが生まれる。</p>
+  <p>2000年代初頭、<b class="gold">タイト・アイズ（Tight Eyez、本名 Ceasare Willis）</b>と<b class="gold">ビッグ・ミーホ（Big Mijo）</b>らが、その踊りを「クランプ（KRUMP）」として確立した。KRUMPは「Kingdom Radically Uplifted Mighty Praise」の頭文字と説明されることが多く、その名の通り、信仰と結びついた「祈りのような踊り」としての一面を持つ。ストリートの厳しい現実の中で、感情を犯罪や暴力ではなく表現へ変換する——その思想こそがクランプの核だ。</p>
+  <p>2005年、写真家デヴィッド・ラシャペル監督のドキュメンタリー映画<b>『RIZE』</b>がクラウン／クランプの世界を撮影し、ジャンルは一気に世界へ知られることになった。バトル（セッション）では「キャラクター（別人格）」を作って踊る文化や、先輩が後輩を育てる「ファム（ファミリー）」の仕組みも特徴だ。</p>
+
+  <h3 class="blk">代表ムーブ</h3>
+  <div class="moves">
+    <span class="mv">Stomp<small>床を強く踏み鳴らす</small></span>
+    <span class="mv">Chest Pop<small>胸を前方へ弾き出す</small></span>
+    <span class="mv">Arm Swing<small>腕を大きく振り抜く</small></span>
+    <span class="mv">Jab<small>拳を突き出す動き</small></span>
+    <span class="mv">Buck Hop<small>弾むように跳ぶフットワーク</small></span>
+    <span class="mv">Kill-off<small>相手を仕留めるように締める決めの表現</small></span>
+    <span class="mv">Get-off<small>感情を爆発させる一連の見せ場</small></span>
+  </div>
+
+  <h3 class="blk">年表 ― KRUMP</h3>
+  <ul class="tl">
+    <li><span class="yr">1992</span><span class="ev">Tommy the Clown がLAでクラウン・ダンシングを開始</span></li>
+    <li><span class="yr">2000–01頃</span><span class="ev">Tight Eyez、Big Mijo らが KRUMP を確立</span></li>
+    <li><span class="yr">2005</span><span class="ev">映画『RIZE』公開。クランプが世界に知られる</span></li>
+    <li><span class="yr">2010s〜</span><span class="ev">世界各地にファムとセッション文化が広がる</span></li>
+  </ul>
+</section>
+
+<!-- ================= LITEFEET ================= -->
+<section id="litefeet">
+  <div class="ghead">
+    <div class="no">GENRE 09</div>
+    <h2>LITE<span class="accent">FEET</span></h2>
+    <div class="jp">ライトフィート</div>
+    <div class="origin">
+      <span class="tag">2000年代半ば〜</span><span class="tag">ニューヨーク（ハーレム／ブロンクス）</span><span class="tag">音楽：クラブ系ヒップホップ</span><span class="tag dim">別名：Getting Lite</span>
+    </div>
+  </div>
+
+  <p class="lead">ニューヨークの地下鉄やストリートで踊られてきた、軽やかで素早いフットワークのジャンル。「軽い足（Lite Feet）」の名の通り、跳ねるようなステップとショーマンシップが命。ハーレムのパーティー文化の直系の子孫だ。</p>
+
+  <h3 class="blk">成り立ち</h3>
+  <p>2000年代半ば、ハーレムとブロンクスの若者たちの間で、それまでのハーレム・シェイクの時代のパーティー文化から発展する形で生まれた。<b class="gold">クライベイビー・コージー（Chrybaby Cozie）</b>はこのジャンルの創始者の一人として知られ、「Getting Lite（軽くなる）」という感覚を中心にスタイルを築いた。</p>
+  <p>2006年の「Chicken Noodle Soup」のヒットは、ハーレム発のパーティーダンスとライトフィートの広がりが重なった象徴的な出来事だ。やがて舞台はクラブから地下鉄へ——ニューヨークの地下鉄車内や駅でパフォーマンスするダンサーたちが観光名物にもなり、WAFFLE（We Are Family For Life Entertainment）のようなクルーが知られるようになった。帽子を使ったトリック（ハットトリック）も名物だ。</p>
+  <p>BPM100前後のクラブ寄りヒップホップに合わせ、細かく速い足さばきと、観客を巻き込むエンターテインメント性で踊る。SNS時代に入ってからは、その「見て楽しい」性質が世界への拡散を後押ししている。</p>
+
+  <h3 class="blk">代表ムーブ</h3>
+  <div class="moves">
+    <span class="mv">Harlem Shake<small>肩と体を小刻みに震わせる土台の動き</small></span>
+    <span class="mv">Tone Wop<small>ライトフィートの代表ステップ</small></span>
+    <span class="mv">Bad One<small>脚を素早く運ぶステップ</small></span>
+    <span class="mv">Rev<small>回転を交えたステップ</small></span>
+    <span class="mv">Lock In<small>リズムに「はめる」感覚のステップ</small></span>
+    <span class="mv">Chicken Noodle Soup<small>腕を振りながら横へ進む2006年の流行ステップ</small></span>
+    <span class="mv">Hat Trick<small>帽子を使ったジャグリング的な見せ技</small></span>
+  </div>
+
+  <h3 class="blk">年表 ― LITEFEET</h3>
+  <ul class="tl">
+    <li><span class="yr">2000s半ば</span><span class="ev">ハーレム／ブロンクスで、パーティーダンスの発展形として成立</span></li>
+    <li><span class="yr">2006</span><span class="ev">「Chicken Noodle Soup」ヒット。ハーレムのダンスが再び全国区に</span></li>
+    <li><span class="yr">2010s</span><span class="ev">地下鉄パフォーマンスがNYの名物に。クルー文化と共に拡散</span></li>
+    <li><span class="yr">2010s後半〜</span><span class="ev">SNSを通じて世界へ。各地でワークショップとバトルが開かれる</span></li>
+  </ul>
+</section>
+
+<!-- ================= VOGUE ================= -->
+<section id="vogue">
+  <div class="ghead">
+    <div class="no">GENRE 10</div>
+    <h2>VOG<span class="accent">UE</span></h2>
+    <div class="jp">ヴォーグ（ボールルーム）</div>
+    <div class="origin">
+      <span class="tag">1960年代〜（ボール文化の源流はさらに古い）</span><span class="tag">ニューヨーク・ハーレム</span><span class="tag">音楽：ディスコ／ハウス</span><span class="tag dim">ボールルーム・カルチャー</span>
+    </div>
+  </div>
+
+  <p class="lead">ファッション誌のモデルのようなポーズ、ランウェイの歩行、そして床への「ディップ」。ハーレムのボールルーム文化の中で、黒人・ラテン系のクィア・コミュニティが築き上げた、美と自己表現のダンス。</p>
+
+  <h3 class="blk">成り立ち</h3>
+  <p>ニューヨークの「ボール（舞踏会）」の伝統は19世紀のハーレムのドラァグ・ボールにまで遡るとされる。1960年代、黒人・ラテン系の参加者が既存のボールの審査に抗して自らの場を作り始め、1972年にはクリスタル・ラベイジャらによって伝説的な「ハウス」——血縁ではなく選ばれた家族の単位——のひとつ、<b class="gold">ハウス・オブ・ラベイジャ</b>が築かれた。ボールではカテゴリーごとに競い合い、トロフィーを巡って「ハウス」同士が誇りを賭けた。</p>
+  <p>ダンスとしてのヴォーグは、ファッション誌『VOGUE』のモデルポーズを直線的な動きでつなぐ表現から生まれた。1982年に<b class="gold">ウィリ・ニンジャ</b>がハウス・オブ・ニンジャを設立し、彼は「ヴォーギングのゴッドファーザー」と呼ばれる存在になる。1990年にはドキュメンタリー映画『パリ、夜は眠らない（Paris Is Burning）』とマドンナの「Vogue」がボール文化を世界に知らしめた。</p>
+  <p>スタイルは3つに大別される。ポーズと「ディップ＆スピン」を軸とする<b>オールドウェイ</b>、柔軟性とイリュージョンを加えた<b>ニューウェイ</b>、そして1990年代に発展した<b>ヴォーグ・フェム</b>——ハンドパフォーマンス、キャットウォーク、ダックウォーク、フロアパフォーマンス、スピン＆ディップの「5つの要素」で構成される、現在最も踊られている形だ。</p>
+
+  <h3 class="blk">代表ムーブ／要素</h3>
+  <div class="moves">
+    <span class="mv">Hand Performance<small>手と腕の造形で魅せる（フェムの要素1）</small></span>
+    <span class="mv">Catwalk<small>ランウェイを歩くような優雅な歩行（要素2）</small></span>
+    <span class="mv">Duckwalk<small>しゃがんだ姿勢で跳ねながら進む（要素3）</small></span>
+    <span class="mv">Floor Performance<small>床での脚や体の表現（要素4）</small></span>
+    <span class="mv">Spin &amp; Dip<small>回転から床へ倒れ込む決め（要素5）</small></span>
+    <span class="mv">Pop, Dip &amp; Spin<small>オールドウェイの基礎となる動きの組み合わせ</small></span>
+    <span class="mv">Hair Control<small>髪の動きまでコントロールする表現</small></span>
+  </div>
+
+  <h3 class="blk">年表 ― VOGUE</h3>
+  <ul class="tl">
+    <li><span class="yr">1960s</span><span class="ev">ハーレムのボール文化が黒人・ラテン系クィア・コミュニティの場として発展</span></li>
+    <li><span class="yr">1972</span><span class="ev">House of LaBeija が築かれる。「ハウス＝選ばれた家族」の文化が広がる</span></li>
+    <li><span class="yr">1982</span><span class="ev">ウィリ・ニンジャが House of Ninja を設立</span></li>
+    <li><span class="yr">1990</span><span class="ev">映画『Paris Is Burning』とマドンナ「Vogue」で世界的に知られる</span></li>
+    <li><span class="yr">1990s〜</span><span class="ev">ヴォーグ・フェムが発展し、ボールシーンは世界各地に広がる</span></li>
+  </ul>
+</section>
+
+<p class="big-quote">ステップは<span class="g">言葉</span>だ。<br>踊りは、その言葉で綴られた<span class="r">生きた歴史</span>だ。</p>
+<p>このアーカイブは入口にすぎない。各ジャンルの奥行きは、フロアで踊り、サイファーに入り、先達から直接受け取ることで初めて体に入る。名前と年表を手がかりに、ぜひ現場のダンスへ。</p>
+
+</main>
+
+<footer>
+  <div class="fb">HISTORY <span>OF</span> DANCE</div>
+  <p>ストリート／クラブダンス10ジャンルの歴史アーカイブ。年号・人名は一般に知られた事実に基づき、諸説ある部分は断定を避けて記述しています。</p>
+  <a class="totop" href="#top">↑ トップへ戻る</a>
+</footer>
+
+</body>
+</html>
